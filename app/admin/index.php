@@ -179,6 +179,8 @@ $payments = $pdo->query(
 
     <hr>
 
+    <a href="activity_logs.php">Activity Logs</a>
+
             </td>
         </tr>
 
