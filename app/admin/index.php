@@ -180,6 +180,7 @@ $payments = $pdo->query(
     <hr>
 
     <a href="activity_logs.php">Activity Logs</a>
+    <a href="user_sessions.php">User Sessions</a>
 
             </td>
         </tr>
